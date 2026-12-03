@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@apibrew/client": "^1.1.73",
-    "react-router-dom": "^6.22.0"
+    "react-router-dom": "^7.18.7"
   },
   "peerDependencies": {
     "react": "^18.2.0"
